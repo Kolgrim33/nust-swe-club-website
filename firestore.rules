@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Join form: anyone may create a well-formed member record; nobody can read, edit or delete from the web.
+    match /members/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['name','faculty','year','skill','interests','createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.faculty is string && request.resource.data.faculty.size() > 0 && request.resource.data.faculty.size() <= 120
+        && request.resource.data.year is string && request.resource.data.year.size() <= 30
+        && request.resource.data.skill is string && request.resource.data.skill.size() <= 30
+        && request.resource.data.interests is list && request.resource.data.interests.size() <= 12
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if false;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

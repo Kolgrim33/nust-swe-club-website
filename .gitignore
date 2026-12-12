@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+*.log
+.env
+.env.*
+.DS_Store
+firebase-debug.log
+# Source material, not part of the website (committee PDF lists people; originals are opaque logos)
+/NUST SWE Club Executive Committee.pdf
+/logo1.png
+/logo2.png

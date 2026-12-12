@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join — NUST SWE Club</title>
+<meta name="description" content="Join the NUST SWE Club. No coding experience required.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/assets/logo1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head><body>
+<main>
+<header class="phead"><div class="big-word" aria-hidden="true">JOIN</div>
+  <div class="wrap"><div class="eyebrow rv">06 / Join</div><h1 class="rv d1">Your seat<br>is open</h1>
+  <p class="rv d2">Takes a minute. No coding experience required.</p></div></header>
+
+<section><div class="wrap" style="max-width:760px">
+<form id="joinForm" class="rv" novalidate>
+  <div class="row">
+    <div class="field"><label for="name">Full name</label><input id="name" name="name" required maxlength="100" autocomplete="name"></div>
+    <div class="field"><label for="faculty">Faculty / School</label><input id="faculty" name="faculty" required maxlength="120" placeholder="e.g. SEECS"></div>
+  </div>
+  <div class="row">
+    <div class="field"><label for="year">Year</label><select id="year" name="year" required><option value="">Select…</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Postgraduate</option></select></div>
+    <div class="field"><label for="skill">Skill level</label><select id="skill" name="skill" required><option value="">Select…</option><option>Complete beginner</option><option>Some experience</option><option>Intermediate</option><option>Advanced</option></select></div>
+  </div>
+  <div class="field"><span class="lbl">Interests</span>
+    <div class="chips">
+      <label><input type="checkbox" name="interests" value="Web"><span>Web</span></label>
+      <label><input type="checkbox" name="interests" value="Mobile"><span>Mobile</span></label>
+      <label><input type="checkbox" name="interests" value="AI / ML"><span>AI / ML</span></label>
+      <label><input type="checkbox" name="interests" value="Systems / Rust"><span>Systems / Rust</span></label>
+      <label><input type="checkbox" name="interests" value="Linux"><span>Linux</span></label>
+      <label><input type="checkbox" name="interests" value="Open source"><span>Open source</span></label>
+      <label><input type="checkbox" name="interests" value="Security"><span>Security</span></label>
+      <label><input type="checkbox" name="interests" value="Hackathons"><span>Hackathons</span></label>
+      <label><input type="checkbox" name="interests" value="Game dev"><span>Game dev</span></label>
+    </div></div>
+  <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div id="msg" role="alert"></div>
+  <button class="btn" type="submit" style="justify-self:start">Join the club →</button>
+</form>
+
+<div id="next" class="next">
+  <div class="check">✓</div>
+  <h2 class="display" style="font-size:clamp(1.8rem,5vw,3rem);margin-bottom:14px">You're in.</h2>
+  <p style="color:#bdbdbd;margin-bottom:28px">Next step: jump into the community.</p>
+  <div id="nextLinks" style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap"></div>
+</div>
+</div></section>
+</main>
+<script src="/assets/app.js" type="module"></script>
+</body></html>
